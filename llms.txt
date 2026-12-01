@@ -111,5 +111,6 @@
 - [Wifi iptv – så fungerar det och vad du behöver tänka på](https://bastaiptvhd.se/blogg/wifi-iptv/): Wifi iptv fungerar bra om signalen är stabil och du har minst 10 Mbit/s per skärm för HD. Med 5 GHz-bandet och en välplacerad router klarar de flesta hem tre streams utan problem. Beställ ett BästaIPTVHD-abonnemang via WhatsApp – ingen bindningstid.
 - [Apple IPTV – komplett guide för iPhone, iPad och Apple TV](https://bastaiptvhd.se/blogg/apple-iptv/): Apple IPTV fungerar på iPhone, iPad och Apple TV via IPTV-appar från App Store. Du behöver ett abonnemang med serveradress, användarnamn och lösenord som du anger i appen. BästaIPTVHD erbjuder abonnemang för 1–3 enheter utan bindningstid, från 179 kr per månad.
 - [Apple IPTV box – välj rätt app och kom igång snabbt](https://bastaiptvhd.se/blogg/apple-iptv-box/): Apple TV fungerar utmärkt som IPTV-box. Ladda ner GSE Smart IPTV eller IPTV Smarters Pro från App Store och logga in med de uppgifter du fått från BästaIPTVHD. Abonnemang finns från 179 kr per månad utan bindningstid.
+- [Apple TV 4K IPTV app – vilka appar passar?](https://bastaiptvhd.se/blogg/apple-tv-4k-iptv-app/): En apple tv 4k iptv app som XCIPTV Player eller Flex IPTV hämtas direkt från App Store och kopplas till ditt IPTV-abonnemang via Xtream Codes API. Inloggningsuppgifterna – server-URL, användarnamn och lösenord – skickas via WhatsApp när betalningen är klar. Rekommenderad hastighet är minst 10 Mbit/s per skärm för HD-kanaler och 25 Mbit/s för 4K.
 
-Senast uppdaterad: 2026-11-30
+Senast uppdaterad: 2026-12-01
