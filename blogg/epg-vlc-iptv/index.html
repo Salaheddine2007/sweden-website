@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPG VLC IPTV – konfigurera programguiden 2026</title>
+<meta name="description" content="Lär dig konfigurera EPG VLC IPTV steg för steg – vi förklarar hur VLC läser programguidedata, varför det kan strula och vad du ska göra.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://bastaiptvhd.se/blogg/epg-vlc-iptv/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="EPG VLC IPTV – konfigurera programguiden 2026">
+<meta property="og:description" content="Lär dig konfigurera EPG VLC IPTV steg för steg – vi förklarar hur VLC läser programguidedata, varför det kan strula och vad du ska göra.">
+<meta property="og:url" content="https://bastaiptvhd.se/blogg/epg-vlc-iptv/">
+<meta property="og:image" content="https://bastaiptvhd.se/assets/og/blogg-epg-vlc-iptv.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:site_name" content="BästaIPTVHD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EPG VLC IPTV – konfigurera programguiden 2026">
+<meta name="twitter:description" content="Lär dig konfigurera EPG VLC IPTV steg för steg – vi förklarar hur VLC läser programguidedata, varför det kan strula och vad du ska göra.">
+<meta name="twitter:image" content="https://bastaiptvhd.se/assets/og/blogg-epg-vlc-iptv.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/mark.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#08001A">
+<link rel="preload" href="/assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=62f4e531">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://bastaiptvhd.se/#org", "name": "BästaIPTVHD", "url": "https://bastaiptvhd.se/", "logo": "https://bastaiptvhd.se/assets/icons/icon-512.png", "areaServed": "SE", "publishingPrinciples": "https://bastaiptvhd.se/om-oss/#sa-skriver-vi", "description": "BästaIPTVHD säljer IPTV-abonnemang med svenska och nordiska kanaler i HD till hushåll i Sverige, med beställning och support via WhatsApp.", "knowsAbout": ["IPTV", "IPTV Sverige", "Nordic IPTV", "Smart TV", "Apple TV", "Android TV", "Fire TV Stick", "EPG"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "availableLanguage": ["sv", "en"], "url": "https://bastaiptvhd.se/kontakt/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://bastaiptvhd.se/#site", "name": "BästaIPTVHD", "url": "https://bastaiptvhd.se/", "inLanguage": "sv-SE", "publisher": {"@id": "https://bastaiptvhd.se/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hem", "item": "https://bastaiptvhd.se/"}, {"@type": "ListItem", "position": 2, "name": "Guider", "item": "https://bastaiptvhd.se/blogg/"}, {"@type": "ListItem", "position": 3, "name": "EPG i VLC", "item": "https://bastaiptvhd.se/blogg/epg-vlc-iptv/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "EPG VLC IPTV – så ställer du in programguiden 2026", "description": "Lär dig konfigurera EPG VLC IPTV steg för steg – vi förklarar hur VLC läser programguidedata, varför det kan strula och vad du ska göra.", "inLanguage": "sv-SE", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "mainEntityOfPage": "https://bastaiptvhd.se/blogg/epg-vlc-iptv/", "image": "https://bastaiptvhd.se/assets/og/blogg-epg-vlc-iptv.png", "author": {"@type": "Organization", "name": "Supporten på BästaIPTVHD", "url": "https://bastaiptvhd.se/om-oss/"}, "publisher": {"@id": "https://bastaiptvhd.se/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://bastaiptvhd.se/blogg/epg-vlc-iptv/#webpage", "url": "https://bastaiptvhd.se/blogg/epg-vlc-iptv/", "name": "EPG VLC IPTV – konfigurera programguiden 2026", "inLanguage": "sv-SE", "isPartOf": {"@id": "https://bastaiptvhd.se/#site"}, "dateModified": "2026-12-04", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".kort", ".facts", "h1"]}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+<div class="ticker" aria-hidden="true"><div class="ticker-in"><span>Svensk och nordisk tv i HD</span><span>Från 64 kr/mån</span><span>Ingen bindningstid</span><span>Hjälp med installationen på WhatsApp</span><span>Smart TV, Fire TV, Apple TV och mobil</span><span>Svensk och nordisk tv i HD</span><span>Från 64 kr/mån</span><span>Ingen bindningstid</span><span>Hjälp med installationen på WhatsApp</span><span>Smart TV, Fire TV, Apple TV och mobil</span></div></div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="BästaIPTVHD, startsida"><img class="mark" src="/assets/icons/mark.svg" width="36" height="36" alt=""><span class="wm"><b>Bästa</b><i>IPTV</i><sup>HD</sup></span></a>
+    <nav class="nav" aria-label="Huvudmeny">
+      <a href="/iptv-abonnemang/">Priser</a>
+      <a href="/installera-iptv/">Installation</a>
+      <a href="/blogg/">Guider</a>
+      <a href="/kontakt/">Kontakt</a>
+      <button class="theme" type="button" aria-label="Byt mellan ljust och mörkt läge" data-theme-toggle>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+      <a class="btn btn-sm nav-cta" data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20vill%20best%C3%A4lla%20B%C3%A4staIPTVHD." rel="noopener" target="_blank">Beställ</a>
+    </nav>
+  </div>
+</header>
+<nav class="crumbs" aria-label="Brödsmulor"><ol class="wrap"><li><a href="https://bastaiptvhd.se/">Hem</a></li><li><a href="https://bastaiptvhd.se/blogg/">Guider</a></li><li aria-current="page">EPG i VLC</li></ol></nav>
+<main id="main">
+<section class="page-head"><div class="wrap"><span class="eyebrow">Guide</span><h1>EPG VLC IPTV – så ställer du in programguiden 2026</h1><p class="post-meta">Publicerad <time datetime="2026-12-04">4 december 2026</time> · Uppdaterad <time datetime="2026-12-04">4 december 2026</time></p></div></section><div class="wrap"><article class="prose"><aside class="kort" aria-label="Kort svar"><div class="kort-title">Kort svar</div><p>VLC stöder EPG-data via url-tvg-attributet i din M3U-spellistefil. Öppna spellistan i VLC och gå till Visa → Programguide för att se programinformationen. EPG-funktionen i VLC är grundläggande jämfört med dedikerade IPTV-appar men fungerar utan extra kostnader.</p></aside><p>Undrar du hur man ställer in <strong>epg vlc iptv</strong> och får upp en fungerande programguide i VLC? VLC stöder EPG-data men kräver att din spellistefil innehåller en specifik länk till en EPG-källa – utan den visas ingenting. I den här artikeln förklarar vi exakt hur du konfigurerar epg vlc iptv, varför det kan strula och vad du kan göra om programguiden uteblir.</p><figure class="feature"><img src="/assets/og/blogg-epg-vlc-iptv.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Epg vlc iptv: EPG VLC IPTV – så ställer du in programguiden 2026"></figure><nav class="toc" aria-label="Innehåll"><p class="toc-title">Innehåll</p><ol><li><a href="#vad-ar-epg-vlc-iptv-och-vad-gor-det">Vad är epg vlc iptv och vad gör det?</a></li><li><a href="#hur-vlc-laser-programguidens-data">Hur VLC läser programguidens data</a></li><li><a href="#steg-for-steg-oppna-iptv-med-epg-i-vlc">Steg för steg: öppna IPTV med EPG i VLC</a></li><li><a href="#vlc-jamfort-med-dedikerade-iptv-appar">VLC jämfört med dedikerade IPTV-appar</a></li><li><a href="#bastaiptvhd-och-vlc">BästaIPTVHD och VLC</a></li><li><a href="#vanliga-problem-och-felsokning">Vanliga problem och felsökning</a></li><li><a href="#vanliga-fragor-om-epg-vlc-iptv">Vanliga frågor om epg vlc iptv</a></li></ol></nav>
+
+<p>En <a href="/">bästa IPTV</a>-tjänst som BästaIPTVHD levererar din spellistelänk och inloggningsinformation via WhatsApp. Du kan klistra in adressen direkt i VLC och börja titta – med EPG-stöd om tjänsten tillhandahåller det.</p>
+
+<p>VLC är ett gratis mediaspelarprogram med öppen källkod som finns för Windows, macOS, Linux, Android och iOS. Det kan spela upp i princip vilket videoformat som helst och stöder nätverksströmmar, vilket gör det populärt för IPTV. EPG-stödet lades till i VLC relativt sent och är inte lika polerat som i appar som byggdes för IPTV från grunden, men det fungerar väl för grundläggande bruk.</p>
+
+<h2 id="vad-ar-epg-vlc-iptv-och-vad-gor-det">Vad är epg vlc iptv och vad gör det?</h2>
+
+<p>EPG är kort för Electronic Program Guide – den digitala programguide som visar vad som sänds nu och senare på varje kanal. Med epg vlc iptv kombinerar du VLC-spelaren med IPTV-streaming och lägger till programguidefunktionen ovanpå. Utan EPG har du bara en lista med kanalnamn, och utan epg vlc iptv-data syns ingenting om vad som faktiskt sänds.</p>
+
+<p>EPG-datan hämtas i XMLTV-format – en XML-fil som innehåller sändningstider, programnamn och korta beskrivningar per kanal. VLC läser den här filen och presenterar informationen i sin inbyggda programguide. Resultatet är att du, precis som i traditionell kabel-TV, kan se "SVT1 – Melodifestivalen 20:00" direkt på rätt kanal och planera kvällens tittande.</p>
+
+<p>En annan fördel med EPG är att du slipper bläddra igenom långa kanallistor utan att veta vad som sänds. Om du vet att det är en fotbollsmatch ikväll men inte vet vilken kanal, kan du med EPG aktivt titta igenom guiden och hitta programmet snabbt. Det är precis det som gör EPG till en viktig del av en bra IPTV-upplevelse, oavsett vilken spelare du använder.</p>
+
+<h2 id="hur-vlc-laser-programguidens-data">Hur VLC läser programguidens data</h2>
+
+<p>För att förstå varför epg vlc iptv ibland fungerar och ibland inte är det bra att känna till hur VLC hanterar EPG tekniskt. VLC läser EPG-adressen från ett attribut som heter <code>url-tvg</code> på den allra första raden i din M3U-spellistefil. Utan det attributet vet inte VLC var programguiden finns och laddar ingenting.</p>
+
+<p>En M3U-spellistefil som stöder EPG börjar med en rad som liknar detta:</p>
+<p><code>#EXTM3U url-tvg="https://din-leverantor.se/epg.xml" tvg-shift=0</code></p>
+<p>Adressen efter <code>url-tvg=</code> är en XMLTV-fil som VLC hämtar och sedan visar via menyn under <em>Visa → Programguide</em>. Saknas attributet helt, eller om adressen är felaktig, laddas aldrig en guide. Grundläggande epg vlc iptv-funktion kräver alltså att just den raden är korrekt i din fil.</p>
+
+<p>Det finns också ett attribut som heter <code>tvg-shift</code> och anger en tidsjustering i timmar. Om EPG-datan visas med fel tid – till exempel en timme för tidigt eller för sent – kan du justera det värdet. Om din leverantör inte har angett ett värde alls är standardvärdet 0, vilket innebär att ingen justering görs. Stöter du på tidsförskjutning i programguiden är det ett tecken på att tvg-shift behöver anpassas till din tidzon.</p>
+
+<h3>Så kopplas kanal till programdata</h3>
+
+<p>Varje kanal i M3U-filen har ett <code>tvg-id</code> som måste matcha ett ID i EPG-filen. Stämmer inte dessa överens, kopplas programdata till fel kanal eller visas inte alls. Det är leverantörens ansvar att hålla dem synkroniserade – det är sällan något du behöver åtgärda själv. Om problemet kvarstår länge är det värt att rapportera det till din leverantör.</p>
+
+<h3>VLCs programguide är grundläggande</h3>
+
+<p>Det är värt att sätta rätt förväntningar: VLC är inte designat som en IPTV-klient, och dess programguide är enkel. Du ser vad som går nu och vad som är näst på den aktiva kanalen – inte en bred tidslinjsvy som täcker alla kanaler på en gång. Om du är van vid TV-guidens rutformat är det här sämre, men det räcker långt för grundläggande epg vlc iptv-användning på dator.</p>
+
+<h2 id="steg-for-steg-oppna-iptv-med-epg-i-vlc">Steg för steg: öppna IPTV med EPG i VLC</h2>
+
+<p>Att sätta upp ett fungerande epg vlc iptv-upplägg är inte svårt om du följer stegen i rätt ordning. Processen är densamma på Windows och macOS, med små skillnader i kortkommandona.</p>
+
+<ol>
+  <li>Starta VLC och gå till <em>Media → Öppna nätverksström</em> (Ctrl+N på Windows, Cmd+N på Mac).</li>
+  <li>Klistra in din M3U-URL från din IPTV-leverantör i adressfältet.</li>
+  <li>Klicka på <em>Spela</em> och vänta tills VLC laddar kanallistan – det tar vanligtvis 5–20 sekunder beroende på listans storlek.</li>
+  <li>När kanallistan visas i spelarlistan, öppna <em>Visa → Programguide</em> i menyraden.</li>
+  <li>Om din M3U-fil innehåller <code>url-tvg</code>-attributet börjar VLC automatiskt ladda EPG-datan i bakgrunden.</li>
+  <li>Vänta ytterligare 30–60 sekunder. En stor EPG-fil tar tid att hämta och tolka.</li>
+</ol>
+
+<p>Det är normalt att epg vlc iptv-guiden inte är omedelbart fullständig. Datan laddas i bakgrunden och fönstret fylls på successivt. Stäng inte VLC under den inledande laddningen om du vill ha fullständig programdata direkt.</p>
+
+<p>Om VLC inte alls visar något alternativ för programguide i menyn, kontrollera att du faktiskt öppnat en spellista via nätverksströmmen och inte en lokal fil. VLC visar ibland inte menyvalet förrän en aktiv nätverksström är öppen. Prova att stänga och öppna spelaren och sedan ladda M3U-URL:en igen.</p>
+
+<h2 id="vlc-jamfort-med-dedikerade-iptv-appar">VLC jämfört med dedikerade IPTV-appar</h2>
+
+<p>Det är ingen hemlighet att epg vlc iptv-upplevelsen skiljer sig avsevärt från vad du får i en app som är byggt specifikt för IPTV-streaming. Tabellen nedan ger en tydlig bild av de viktigaste skillnaderna.</p>
+
+<div class="table-wrap" tabindex="0" role="region" aria-label="Tabell 1, kan rullas i sidled">
+<table>
+  <thead>
+    <tr>
+      <th>Funktion</th>
+      <th>VLC</th>
+      <th>Dedikerad IPTV-app</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>EPG-stöd</td>
+      <td>Grundläggande via url-tvg i M3U</td>
+      <td>Fullt stöd, enkelt att konfigurera</td>
+    </tr>
+    <tr>
+      <td>Programguidevy</td>
+      <td>Nuvarande + nästa program</td>
+      <td>Grid-vy med hela dagsschemat</td>
+    </tr>
+    <tr>
+      <td>Kanalnavigering</td>
+      <td>Via spellista, ingen sortering</td>
+      <td>Kategorier, favoriter, sökfunktion</td>
+    </tr>
+    <tr>
+      <td>Automatisk EPG-uppdatering</td>
+      <td>Nej, kräver omstart av VLC</td>
+      <td>Ja, uppdateras i bakgrunden</td>
+    </tr>
+    <tr>
+      <td>Plattformar</td>
+      <td>PC, Mac, Linux, mobil</td>
+      <td>Smart-TV, Android, iOS, Apple TV</td>
+    </tr>
+    <tr>
+      <td>Kostnad</td>
+      <td>Gratis och öppen källkod</td>
+      <td>Varierar, ofta gratis</td>
+    </tr>
+    <tr>
+      <td>Bildkvalitet HD/4K</td>
+      <td>Mycket bra</td>
+      <td>Bra till mycket bra</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<p>Väljer du epg vlc iptv är VLC ett bra val om du primärt tittar på dator och inte behöver en bred vecko- eller dagsschemasvy. Vill du ha en upplevelse som liknar vanlig TV med en tydlig tidslinjsguide är en IPTV-specifik app bättre. Läs mer om alternativen i vår guide om <a href="/blogg/iptv-epg-tv-guide/">IPTV EPG TV-guide</a>.</p>
+
+<p>En annan praktisk fördel med VLC är att det fungerar på i princip alla datorer utan att du behöver installera extra codec-paket eller drivrutiner. Eftersom VLC redan är installerat på många datorer är tröskeln låg för att prova IPTV för första gången. Om du sedan vill ha fler funktioner kring programguide och kanalhantering kan du alltid byta till en mer specialiserad app senare.</p>
+
+<h2 id="bastaiptvhd-och-vlc">BästaIPTVHD och VLC</h2>
+
+<p>Ett abonnemang från BästaIPTVHD fungerar utan problem i VLC. Du beställer via WhatsApp, betalar och får sedan din inloggningsinformation – serveradress, användarnamn och lösenord. Med dessa uppgifter skapar du din M3U-URL och klistrar in den direkt i VLC.</p>
+
+<p>När du testar epg vlc iptv med ett BästaIPTVHD-abonnemang kan du förvänta dig kanaler från Sverige, Norge, Danmark och Finland, med HD-kvalitet och 4K där kanalen sänder det. VLC hanterar de här strömarna bra, men för att klara 4K rekommenderas minst 25 Mbit/s. HD kräver minst 10 Mbit/s per skärm. Du kan mäta din faktiska uppkoppling på <a href="https://www.bredbandskollen.se/" target="_blank" rel="noopener">Bredbandskollen</a>, som drivs av Internetstiftelsen och ger ett tillförlitligt mätresultat.</p>
+
+<p>Priserna börjar från 179 kr för ett månadsabonnemang med en enhet. Ett årsabonnemang kostar 769 kr för en enhet – det innebär 64 kr per månad. Vill du prenumerera för två enheter kostar ett år 1 229 kr, och för tre enheter 1 779 kr. Det finns inga bindningstider och abonnemanget förnyas inte automatiskt. Hela prislistan finns på <a href="/iptv-abonnemang/">IPTV-abonnemang</a>.</p>
+
+<p>Betalning sker med Visa, Mastercard, Maestro, Klarna, Apple Pay, Google Pay eller PayPal. Notera att Swish inte accepteras – om du föredrar mobila betalningar är Apple Pay och Google Pay de enklaste alternativen. Inloggningsuppgifterna skickas via WhatsApp när betalningen är registrerad, och du kan börja titta direkt utan att behöva ladda ner någon separat klientapp till VLC.</p>
+
+<p>En viktig detalj: antalet enheter gäller <em>samtida</em> tittare, inte hur många enheter du har installerat spelaren på. Du kan ha VLC och din spellistelänk på tre datorer, men om du bara betalt för en enhet kan bara en strömma i taget. Vill du köra epg vlc iptv på din bärbara och din partners dator på en gång väljer du ett abonnemang för två enheter.</p>
+
+<h2 id="vanliga-problem-och-felsokning">Vanliga problem och felsökning</h2>
+
+<p>Det finns ett antal typiska hinder som dyker upp när man konfigurerar epg vlc iptv. Här är de vanligaste och hur du löser dem.</p>
+
+<h3>Programguiden är tom trots att den öppnas</h3>
+<p>Nästan alltid beror det på att M3U-filen saknar <code>url-tvg</code>-attributet. Öppna filen i en textredigerare och kontrollera den allra första raden. Saknas attributet, be din IPTV-leverantör om en M3U-URL som inkluderar EPG-stöd.</p>
+
+<h3>EPG visar fel program på kanalen</h3>
+<p>Programdata kopplas via kanal-ID (<code>tvg-id</code>). Om spellistans ID inte matchar ID i EPG-filen kopplas datan till fel kanal. Det är leverantörens ansvar att synkronisera dessa, men om felet kvarstår länge är det värt att rapportera det direkt till din leverantör.</p>
+
+<h3>VLC verkar hänga sig när EPG laddas</h3>
+<p>En EPG-fil för hundratals kanaler kan vara flera megabyte och ta lång tid att ladda. Vänta minst 60–90 sekunder. Fryser VLC helt, stäng programmet, öppna Aktivitetshanteraren (Windows) eller Aktivitetsövervakaren (Mac) och avsluta eventuella kvarvarande VLC-processer, starta sedan om. Fler råd finns i vår guide om <a href="/blogg/iptv-pa-vlc/">IPTV i VLC</a>.</p>
+
+<h3>Programguiden visar rätt program men fel tider</h3>
+<p>Fel tider i EPG beror vanligtvis på att tvg-shift-värdet inte är korrekt inställt för din tidzon. Om du befinner dig i Sverige (UTC+1 vintertid, UTC+2 sommartid) och EPG-filen är skapad för UTC, kan programtiderna visas en eller två timmar fel. Det är en inställning i M3U-filens header som din leverantör behöver justera – rapportera felet med ett exempel på vilket program som visades fel och vid vilken tid.</p>
+
+<h3>EPG-datan är gammal eller uppdateras inte</h3>
+<p>VLC laddar EPG-filen en gång när du öppnar spellistan men uppdaterar den inte under sessionen. Det gäller för allt som rör epg vlc iptv i VLC – varje ny session börjar om från senast hämtad fil. Om guiden ser gammal ut, stäng VLC och öppna spellistan på nytt för att ladda om programguiden med aktuell data.</p>
+
+<div class="post-cta"><strong>Prova IPTV med EPG-stöd</strong>Beställ ett BästaIPTVHD-abonnemang och få din spellistelänk på WhatsApp – fungerar direkt i VLC. <a data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20har%20l%C3%A4st%20om%20epg%20vlc%20iptv%20och%20vill%20best%C3%A4lla." rel="noopener" target="_blank">Beställ via WhatsApp</a></div>
+
+<h2 id="vanliga-fragor-om-epg-vlc-iptv">Vanliga frågor om epg vlc iptv</h2>
+
+<h3>Stöder alla versioner av VLC EPG?</h3>
+<p>VLC version 3.0 och senare har inbyggt stöd för EPG via XMLTV-formatet. Äldre versioner kan ha begränsat eller inget EPG-stöd, vilket gör att epg vlc iptv-funktionen inte fungerar som förväntat. Om du kör en gammal version är det värt att uppgradera till den senaste stabila versionen från <a href="https://www.videolan.org/vlc/" target="_blank" rel="noopener">VideoLAN.org</a>, som är gratis och öppen källkod.</p>
+
+<h3>Kan jag lägga till en EPG-URL manuellt i VLC?</h3>
+<p>VLC läser EPG-adressen från M3U-filens <code>url-tvg</code>-attribut, inte via ett separat inställningsfönster. Saknas attributet kan du redigera M3U-filen och lägga till det manuellt, men då behöver du URL:en till EPG-filen från din leverantör. Kontakta din IPTV-leverantör för rätt adress.</p>
+
+<h3>Fungerar epg vlc iptv på mobil?</h3>
+<p>VLC finns för Android och iOS och kan spela IPTV-strömmar från en M3U-URL även på mobilen. EPG-stödet i VLC för mobil är dock ännu mer begränsat än på dator. Om du vill titta på mobil och ha en bra programguide rekommenderar vi en IPTV-app som är anpassad för mobilanvändning – VLC lämpar sig bäst för epg vlc iptv på dator.</p>
+
+<h3>Vad skiljer EPG i VLC från Smart-TV-appar?</h3>
+<p>En Smart-TV-app byggd för IPTV uppdaterar programguiden kontinuerligt i bakgrunden och presenterar den som en visuell TV-guide med tidslinje, kategorier och sökning. VLC är en generell mediaspelarsätt där EPG är ett tillägg snarare än en kärnfunktion. Om EPG är viktigt för din tittarupplevelse, titta på dedikerade alternativ i guiden om <a href="/blogg/iptv-epg-tv-guide/">IPTV EPG TV-guide</a>.</p>
+
+<h3>Hur många enheter kan jag använda med BästaIPTVHD?</h3>
+<p>Du väljer ett abonnemang med en, två eller tre enheter som kan strömma epg vlc iptv-kanaler på en gång. Vill du använda tjänsten på fler enheter samtidigt väljer du ett högre abonnemang. Alla planer innehåller samma kanaler och kvalitet – skillnaden är enbart antalet samtida tittare. Priserna börjar från 179 kr per månad för en enhet.</p>
+<aside class="sources" aria-label="Källor"><p class="sources-h">Källor och officiella hjälpsidor</p><ul><li><a href="https://www.bredbandskollen.se/" target="_blank" rel="noopener">Bredbandskollen (Internetstiftelsen)</a></li><li><a href="https://www.videolan.org/vlc/" target="_blank" rel="noopener">VideoLAN VLC</a></li><li><a href="https://www.hallakonsument.se/" target="_blank" rel="noopener">Hallå konsument</a></li></ul></aside><aside class="author" aria-label="Om skribenten"><img class="author-pic" src="/assets/icons/mark.svg" width="56" height="56" alt=""><div><p><strong>Supporten på BästaIPTVHD</strong></p><p>Guiderna skrivs av supporten på BästaIPTVHD, samma personer som svarar på WhatsApp. Inställningar och appfunktioner kontrolleras mot tillverkarnas egna hjälpsidor, och vi rättar texten när något ändras. <a href="/om-oss/#sa-skriver-vi">Så skriver vi guiderna</a>.</p></div></aside><nav class="pn" aria-label="Fler guider"><a class="prev" href="https://bastaiptvhd.se/blogg/enigma2-iptv-epg/" rel="prev"><small>Föregående guide</small>Enigma2 IPTV EPG – så konfigurerar du programguiden</a></nav></article></div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand brand-foot" href="/" aria-label="BästaIPTVHD, startsida"><img class="mark" src="/assets/icons/mark.svg" width="36" height="36" alt=""><span class="wm"><b>Bästa</b><i>IPTV</i><sup>HD</sup></span></a>
+      <p class="foot-note">Abonnemang för svensk och nordisk tv i HD. Beställning och support via WhatsApp.</p>
+      <dl class="foot-contact">
+        <dt>WhatsApp</dt><dd><a data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20vill%20best%C3%A4lla%20B%C3%A4staIPTVHD." rel="noopener" target="_blank">+32 497 06 37 17</a></dd>
+      </dl>
+    </div>
+    <nav class="foot-nav" aria-label="Sidfot">
+      <a href="/iptv-abonnemang/">IPTV-abonnemang och priser</a>
+      <a href="/iptv-pa-smart-tv/">IPTV på Smart TV</a>
+      <a href="/iptv-box/">IPTV-box</a>
+      <a href="/iptv-for-sport/">Sport via IPTV</a>
+      <a href="/installera-iptv/">Installera IPTV</a>
+      <a href="/vanliga-fragor/">Vanliga frågor</a>
+      <a href="/blogg/">Guider</a>
+      <a href="/om-oss/">Om oss</a>
+      <a href="/kontakt/">Kontakt</a>
+      <a href="/villkor/">Villkor</a>
+      <a href="/integritetspolicy/">Integritetspolicy</a>
+      <a href="/cookies/">Cookies och statistik</a>
+    </nav>
+  </div>
+  <p class="wrap foot-legal">BästaIPTVHD är en oberoende tjänst och har inget samarbete med de tv-bolag, appar eller tillverkare som nämns på sidan. Kanalutbudet kan ändras över tid. © 2026 BästaIPTVHD</p>
+</footer>
+<a class="wa-float" data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20vill%20best%C3%A4lla%20B%C3%A4staIPTVHD." rel="noopener" target="_blank" aria-label="Beställ på WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>Beställ på WhatsApp</a>
+<a class="form-float" data-form-jump data-track="form_jump" href="/kontakt/" aria-label="Skriv till oss i kontaktformuläret"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><span>Skriv till oss</span></a>
+<aside aria-label="Beställ"><a class="sticky-cta" data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20vill%20best%C3%A4lla%20B%C3%A4staIPTVHD." rel="noopener" target="_blank">Beställ via WhatsApp <span>från 64 kr/mån</span></a></aside>
+<div class="consent" role="dialog" aria-live="polite" aria-label="Statistik" hidden data-consent>
+  <p>Vi vill räkna besök och klick för att förbättra sidan. Inga cookies, inga annonsspårare. <a href="/cookies/">Läs mer</a></p>
+  <div class="consent-btns">
+    <button class="btn btn-sm btn-line" type="button" data-consent-choice="no">Nej tack</button>
+    <button class="btn btn-sm" type="button" data-consent-choice="yes">Godkänn</button>
+  </div>
+</div>
+<script src="/assets/site.js?v=d983689b" defer></script>
+</body>
+</html>
