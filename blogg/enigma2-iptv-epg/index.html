@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enigma2 iptv epg – konfigurera programguiden 2026</title>
+<meta name="description" content="Konfigurera enigma2 iptv epg på din mottagare – steg-för-steg-guide för EPG-Importer och CrossEPG med BästaIPTVHD-abonnemang och XMLTV.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://bastaiptvhd.se/blogg/enigma2-iptv-epg/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Enigma2 iptv epg – konfigurera programguiden 2026">
+<meta property="og:description" content="Konfigurera enigma2 iptv epg på din mottagare – steg-för-steg-guide för EPG-Importer och CrossEPG med BästaIPTVHD-abonnemang och XMLTV.">
+<meta property="og:url" content="https://bastaiptvhd.se/blogg/enigma2-iptv-epg/">
+<meta property="og:image" content="https://bastaiptvhd.se/assets/og/blogg-enigma2-iptv-epg.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:site_name" content="BästaIPTVHD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Enigma2 iptv epg – konfigurera programguiden 2026">
+<meta name="twitter:description" content="Konfigurera enigma2 iptv epg på din mottagare – steg-för-steg-guide för EPG-Importer och CrossEPG med BästaIPTVHD-abonnemang och XMLTV.">
+<meta name="twitter:image" content="https://bastaiptvhd.se/assets/og/blogg-enigma2-iptv-epg.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/mark.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#08001A">
+<link rel="preload" href="/assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=62f4e531">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://bastaiptvhd.se/#org", "name": "BästaIPTVHD", "url": "https://bastaiptvhd.se/", "logo": "https://bastaiptvhd.se/assets/icons/icon-512.png", "areaServed": "SE", "publishingPrinciples": "https://bastaiptvhd.se/om-oss/#sa-skriver-vi", "description": "BästaIPTVHD säljer IPTV-abonnemang med svenska och nordiska kanaler i HD till hushåll i Sverige, med beställning och support via WhatsApp.", "knowsAbout": ["IPTV", "IPTV Sverige", "Nordic IPTV", "Smart TV", "Apple TV", "Android TV", "Fire TV Stick", "EPG"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "availableLanguage": ["sv", "en"], "url": "https://bastaiptvhd.se/kontakt/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://bastaiptvhd.se/#site", "name": "BästaIPTVHD", "url": "https://bastaiptvhd.se/", "inLanguage": "sv-SE", "publisher": {"@id": "https://bastaiptvhd.se/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hem", "item": "https://bastaiptvhd.se/"}, {"@type": "ListItem", "position": 2, "name": "Guider", "item": "https://bastaiptvhd.se/blogg/"}, {"@type": "ListItem", "position": 3, "name": "Enigma2 EPG", "item": "https://bastaiptvhd.se/blogg/enigma2-iptv-epg/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Enigma2 IPTV EPG – så konfigurerar du programguiden", "description": "Konfigurera enigma2 iptv epg på din mottagare – steg-för-steg-guide för EPG-Importer och CrossEPG med BästaIPTVHD-abonnemang och XMLTV.", "inLanguage": "sv-SE", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "mainEntityOfPage": "https://bastaiptvhd.se/blogg/enigma2-iptv-epg/", "image": "https://bastaiptvhd.se/assets/og/blogg-enigma2-iptv-epg.png", "author": {"@type": "Organization", "name": "Supporten på BästaIPTVHD", "url": "https://bastaiptvhd.se/om-oss/"}, "publisher": {"@id": "https://bastaiptvhd.se/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://bastaiptvhd.se/blogg/enigma2-iptv-epg/#webpage", "url": "https://bastaiptvhd.se/blogg/enigma2-iptv-epg/", "name": "Enigma2 iptv epg – konfigurera programguiden 2026", "inLanguage": "sv-SE", "isPartOf": {"@id": "https://bastaiptvhd.se/#site"}, "dateModified": "2026-12-04", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".kort", ".facts", "h1"]}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+<div class="ticker" aria-hidden="true"><div class="ticker-in"><span>Svensk och nordisk tv i HD</span><span>Från 64 kr/mån</span><span>Ingen bindningstid</span><span>Hjälp med installationen på WhatsApp</span><span>Smart TV, Fire TV, Apple TV och mobil</span><span>Svensk och nordisk tv i HD</span><span>Från 64 kr/mån</span><span>Ingen bindningstid</span><span>Hjälp med installationen på WhatsApp</span><span>Smart TV, Fire TV, Apple TV och mobil</span></div></div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="BästaIPTVHD, startsida"><img class="mark" src="/assets/icons/mark.svg" width="36" height="36" alt=""><span class="wm"><b>Bästa</b><i>IPTV</i><sup>HD</sup></span></a>
+    <nav class="nav" aria-label="Huvudmeny">
+      <a href="/iptv-abonnemang/">Priser</a>
+      <a href="/installera-iptv/">Installation</a>
+      <a href="/blogg/">Guider</a>
+      <a href="/kontakt/">Kontakt</a>
+      <button class="theme" type="button" aria-label="Byt mellan ljust och mörkt läge" data-theme-toggle>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+      <a class="btn btn-sm nav-cta" data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20vill%20best%C3%A4lla%20B%C3%A4staIPTVHD." rel="noopener" target="_blank">Beställ</a>
+    </nav>
+  </div>
+</header>
+<nav class="crumbs" aria-label="Brödsmulor"><ol class="wrap"><li><a href="https://bastaiptvhd.se/">Hem</a></li><li><a href="https://bastaiptvhd.se/blogg/">Guider</a></li><li aria-current="page">Enigma2 EPG</li></ol></nav>
+<main id="main">
+<section class="page-head"><div class="wrap"><span class="eyebrow">Guide</span><h1>Enigma2 IPTV EPG – så konfigurerar du programguiden</h1><p class="post-meta">Publicerad <time datetime="2026-12-04">4 december 2026</time> · Uppdaterad <time datetime="2026-12-04">4 december 2026</time></p></div></section><div class="wrap"><article class="prose"><aside class="kort" aria-label="Kort svar"><div class="kort-title">Kort svar</div><p>Enigma2 iptv epg konfigureras med EPG-Importer eller CrossEPG, där du anger XMLTV-URL:en från din IPTV-leverantör. BästaIPTVHD levererar EPG-data i XMLTV-format som fungerar med alla Enigma2-boxar oavsett märke. Schemalägg automatisk uppdatering en gång per dygn för att alltid ha en aktuell programtablå.</p></aside><p>Med ett <a href="/">bästa IPTV</a>-abonnemang och en Enigma2-mottagare kan du få en fullständig elektronisk programguide direkt i din box. Enigma2 iptv epg fungerar genom att mottagaren hämtar schemalagd kanaldata från din IPTV-leverantörs XMLTV-server – precis som en vanlig satellit-EPG, men via internet. Den här guiden visar steg för steg hur du konfigurerar det och felsöker de vanligaste problemen.</p><figure class="feature"><img src="/assets/og/blogg-enigma2-iptv-epg.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Enigma2 iptv epg: Enigma2 IPTV EPG – så konfigurerar du programguiden"></figure><nav class="toc" aria-label="Innehåll"><p class="toc-title">Innehåll</p><ol><li><a href="#vad-ar-enigma2-iptv-epg">Vad är enigma2 iptv epg?</a></li><li><a href="#vad-behover-du-for-att-komma-igang">Vad behöver du för att komma igång?</a></li><li><a href="#konfigurera-epg-importer-for-iptv-kanaler">Konfigurera EPG-Importer för IPTV-kanaler</a></li><li><a href="#crossepg-for-aldre-enigma2-images">CrossEPG för äldre Enigma2-images</a></li><li><a href="#jamforelse-av-de-vanligaste-epg-metoderna">Jämförelse av de vanligaste EPG-metoderna</a></li><li><a href="#vanliga-problem-och-hur-du-loser-dem">Vanliga problem och hur du löser dem</a></li><li><a href="#tips-for-stabil-uppspelning-och-valkonfigurerad-epg">Tips för stabil uppspelning och välkonfigurerad EPG</a></li><li><a href="#bastaiptvhd-och-din-enigma2-box">BästaIPTVHD och din Enigma2-box</a></li><li><a href="#vanliga-fragor-om-enigma2-iptv-epg">Vanliga frågor om enigma2 iptv epg</a></li></ol></nav>
+
+<h2 id="vad-ar-enigma2-iptv-epg">Vad är enigma2 iptv epg?</h2>
+<p>EPG är förkortningen för Electronic Program Guide – det programtablå-system som visar vad som sänds nu och de kommande dagarna. I en traditionell Enigma2-box hämtas denna data från satellit-strömmen, inbakad i den digitala signalen. När du lägger till IPTV-kanaler finns ingen sådan inbakad EPG-data, och boxen behöver istället hämta informationen från en extern källa.</p>
+<p>Det formatet som används heter XMLTV – ett standardiserat XML-dataformat med programtider, titlar, beskrivningar och kanal-ID:n. BästaIPTVHD levererar enigma2 iptv epg-data i det här formatet via en URL som du anger i ditt EPG-plugin. Resultatet är att du ser en komplett programtablå för alla IPTV-kanaler, precis som du är van vid från traditionell satellit-TV, med möjlighet att se vad som sänds de kommande sju dagarna.</p>
+<p>Enigma2 iptv epg kräver att du installerar och konfigurerar ett EPG-plugin i din box, till exempel EPG-Importer eller CrossEPG, och anger URL:en till leverantörens XMLTV-fil. Vilken metod som passar bäst beror på vilket image (operativsystem) din box kör, men grundprincipen är densamma för alla Enigma2-mottagare oavsett märke.</p>
+<p>Det är värt att skilja mellan EPG för satellitkanaler och EPG för IPTV-kanaler. Satellitkanaler hämtar sin EPG inbakad i DVB-signalen, medan IPTV-kanaler alltid behöver en extern XMLTV-källa. Du kan ha båda typerna aktiva samtidigt i en Enigma2-box utan att de stör varandra, vilket gör Enigma2 till ett flexibelt alternativ för den som kombinerar satellit med IPTV.</p>
+
+<h2 id="vad-behover-du-for-att-komma-igang">Vad behöver du för att komma igång?</h2>
+<p>Innan du konfigurerar enigma2 iptv epg behöver du ha tre saker på plats. Först ett aktivt IPTV-abonnemang med inloggningsuppgifter – serveradress, användarnamn och lösenord. Dessa skickas via WhatsApp när du <a href="/iptv-abonnemang/">beställer ett abonnemang</a>, och du behöver ha dem tillgängliga när du konfigurerar EPG-pluginet.</p>
+<p>Du behöver också en Enigma2-mottagare ansluten till internet. Det spelar ingen roll om det är en Dreambox, VU+, Formuler, Gigablue, Octagon eller något annat märke – alla enheter som kör Enigma2 kan konfigurera enigma2 iptv epg på samma sätt. Nätverksanslutningen bör klara minst 10 Mbit/s per aktiv skärm för HD-kanaler och minst 25 Mbit/s för de kanaler som sänder i 4K.</p>
+<p>För EPG-hämtning räcker en normalsnabb bredbandsuppkoppling utan problem. Själva XMLTV-filen är förhållandevis liten och laddas ner i bakgrunden, vanligtvis automatiskt en till två gånger per dygn. Hur snabb din uppkoppling är kan du enkelt kontrollera på <a href="https://www.bredbandskollen.se/" target="_blank" rel="noopener">Bredbandskollen</a>, som drivs av Internetstiftelsen och är helt gratis att använda.</p>
+
+<h2 id="konfigurera-epg-importer-for-iptv-kanaler">Konfigurera EPG-Importer för IPTV-kanaler</h2>
+<p>EPG-Importer är ett av de mest använda tilläggen för enigma2 iptv epg på moderna Enigma2-images, bland annat OpenATV, OpenPLi och OpenVIX. Du hittar det som ett plugin under Plugins-menyn. Om det inte är installerat söker du efter det via Plugin Browser (Blå knapp → Plugin Browser → Extensions → EPG-Importer).</p>
+<p>Öppna EPG-Importer och gå till fliken Sources. Välj Add source och ange typ XMLTV. Fyll sedan i URL:en till din EPG-källa. URL:en för enigma2 iptv epg-data hos BästaIPTVHD ser normalt ut som:</p>
+<p><code>http://[serveradress]/xmltv.php?username=[användarnamn]&amp;password=[lösenord]</code></p>
+<p>Byt ut [serveradress], [användarnamn] och [lösenord] mot de uppgifter du fick via WhatsApp. Spara källan och välj Import now för att hämta data omedelbart och kontrollera att det fungerar. Om importen lyckas syns ett bekräftelsemeddelande med antal hämtade kanaler och program. Bocka sedan i Auto import vid uppstart och ange ett klockslag för daglig automatisk uppdatering, till exempel klockan 04:00.</p>
+<p>Det är också möjligt att lägga till enigma2 iptv epg-källan direkt i EPG-Importer via fjärrkontrollen eller via OpenWebif – boxens inbyggda webbgränssnitt som du når från en dator i samma nätverk. OpenWebif ger ett bekvämare tangentbord om du är van vid datorer och vill slippa skriva långa URL:er med fjärrkontrollen.</p>
+
+<h3>Koppla EPG-data till rätt kanaler</h3>
+<p>En vanlig utmaning med enigma2 iptv epg är att EPG-data inte automatiskt kopplas till rätt kanalnamn. EPG-källan innehåller kanal-ID:n som måste matcha de ID:n som är inbyggda i din kanallist. I EPG-Importer finns en Mappings-funktion där du kan para ihop EPG-ID:n med dina kanaler manuellt eller halvautomatiskt via sökning.</p>
+<p>Om du har installerat IPTV-kanalerna via ett M3U-plugin som e2m3u2bouquet, hämtas EPG-URL och kanal-ID:n oftast automatiskt från M3U-filen – de är inbyggda i URL-parametrarna för varje kanal. Då sköts kopplingen utan att du behöver göra något manuellt, och EPG-tablån visas direkt utan ytterligare konfiguration. Kontrollera att tvg-id-parametern i M3U-filen matchar ID:na i XMLTV-källan – de ska vara identiska strängar.</p>
+<p>Har du konfigurerat EPG-Importer och fortfarande saknar EPG för enstaka kanaler, kan det bero på att just de kanalerna saknar kanal-ID i M3U-filen. Kontakta support via WhatsApp om du märker att ett flertal viktiga kanaler konsekvent saknar programtablå trots att övriga kanaler fungerar.</p>
+
+<h2 id="crossepg-for-aldre-enigma2-images">CrossEPG för äldre Enigma2-images</h2>
+<p>På äldre Enigma2-images är CrossEPG ett vanligt alternativ för enigma2 iptv epg. Det fungerar på liknande sätt som EPG-Importer men har ett något annorlunda gränssnitt och fler inställningsmöjligheter för avancerade användare. Du hittar CrossEPG under Plugins → Extensions och konfigurerar sedan en XMLTV-källa under alternativet XEPGDB (XMLTV).</p>
+<p>Klicka på Add downloader och välj XMLTV som typ. Fyll i din EPG-URL och spara. CrossEPG laddar sedan ner EPG-data till boxens minne och gör informationen tillgänglig för alla kanaler med matchande ID:n. Även här är det viktigt att kanal-ID:na i EPG-filen stämmer med dem i din kanallist för att tablån ska visas korrekt.</p>
+<p>Det enklaste sättet att undvika problem vid start är att välja Full download istället för Update only när du hämtar enigma2 iptv epg-data för första gången med CrossEPG. Det säkerställer att all EPG-data är aktuell och komplett, utan luckor i programtablån som annars kan uppstå om boxen bara hämtar förändringar.</p>
+
+<h2 id="jamforelse-av-de-vanligaste-epg-metoderna">Jämförelse av de vanligaste EPG-metoderna</h2>
+<p>Det finns flera sätt att konfigurera enigma2 iptv epg, med olika krav på tekniska kunskaper och olika grad av automatik. Här är en jämförelse av de fyra vanligaste metoderna:</p>
+
+<div class="table-wrap" tabindex="0" role="region" aria-label="Tabell 1, kan rullas i sidled"><table>
+<thead>
+<tr>
+<th>Metod</th>
+<th>Plugin</th>
+<th>Svårighetsgrad</th>
+<th>Automatisk uppdatering</th>
+<th>Passar bäst för</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Automatisk via M3U</td>
+<td>e2m3u2bouquet</td>
+<td>Låg</td>
+<td>Ja</td>
+<td>Nybörjare</td>
+</tr>
+<tr>
+<td>EPG-Importer med XMLTV</td>
+<td>EPG-Importer</td>
+<td>Medel</td>
+<td>Ja (schema)</td>
+<td>De flesta användare</td>
+</tr>
+<tr>
+<td>CrossEPG med XMLTV</td>
+<td>CrossEPG</td>
+<td>Medel</td>
+<td>Ja (schema)</td>
+<td>Äldre Enigma2-images</td>
+</tr>
+<tr>
+<td>Manuell import</td>
+<td>Inbyggt</td>
+<td>Hög</td>
+<td>Nej</td>
+<td>Avancerade användare</td>
+</tr>
+</tbody>
+</table></div>
+
+<p>För de allra flesta är EPG-Importer med automatisk daglig uppdatering det bästa valet. Det kräver en initial konfiguration men sköter sig sedan helt på egen hand och ger alltid en uppdaterad programtablå utan att du behöver tänka på det.</p>
+
+<h2 id="vanliga-problem-och-hur-du-loser-dem">Vanliga problem och hur du löser dem</h2>
+<p>Det vanligaste problemet med enigma2 iptv epg är att tablån är tom trots att du konfigurerat allt rätt. Det beror nästan alltid på att kanal-ID:na i EPG-filen inte matchar ID:na i kanalisten på din box. Kontrollera att din M3U-lista och XMLTV-URL:en är från samma tjänst och att uppgifterna är korrekt inlagda, utan extra mellanslag eller felstavningar.</p>
+<p>Ett annat problem är att EPG-data visas för fel kanaler. Det händer när enigma2 iptv epg-systemet parar ihop kanal-ID:n på fel sätt, till exempel om du har blandat kanaler från flera IPTV-tjänster i samma kanallist. Lösningen är att ta bort gamla EPG-källor och bara ha en aktiv XMLTV-källa kopplad till ditt BästaIPTVHD-abonnemang.</p>
+<p>Om EPG-data uppdateras men försvinner efter omstart av boxen, kontrollera att du har aktiverat Auto import vid uppstart i pluginets inställningar. EPG-data lagras normalt i boxens RAM-minne under körning, och om pluginet inte startar automatiskt hämtas ingen ny EPG förrän du gör det manuellt.</p>
+
+<h3>Nätverksproblem och EPG-hämtning</h3>
+<p>Om enigma2 iptv epg-data inte laddas ner alls, kontrollera att din box faktiskt har åtkomst till internet. Öppna boxens inbyggda webbläsare och testa att ladda en sida. Om inte det fungerar är det ett nätverksproblem som behöver åtgärdas – kontrollera routerinställningar, nätverkskabeln och att boxen fått en IP-adress via DHCP.</p>
+<p>Det händer också att EPG-URL:en slutar fungera om ditt abonnemang har löpt ut. Förnya abonnemanget så aktiveras åtkomsten igen. En annan vanlig orsak är att URL:en kopierades med fel, till exempel ett extra mellanslag i slutet eller ett saknat specialtecken. Kopiera URL:en direkt från WhatsApp-chatten där du fick uppgifterna för att undvika sådana fel.</p>
+
+<h2 id="tips-for-stabil-uppspelning-och-valkonfigurerad-epg">Tips för stabil uppspelning och välkonfigurerad EPG</h2>
+<p>En stabil nätverksanslutning är grundförutsättningen för att enigma2 iptv epg ska fungera som det ska. En kablanslutning via Ethernet är mer stabil än WiFi och minskar risken för att kanaler buffrar eller att EPG-nedladdningen avbryts. Läs mer om varför kanalerna kan bli ryckiga i vår guide om <a href="/blogg/iptv-laggar/">när IPTV laggar</a>.</p>
+<p>Schemalägg EPG-hämtningen till en tidpunkt när du normalt inte tittar, till exempel klockan 03:00–05:00. Då stör nedladdningen inte uppspelningen och du har alltid aktuell programinformation när du sätter dig framför TV:n på kvällen. Sju dagars EPG-data framåt är standard och tillräckligt för nästan alla.</p>
+<p>Om din box har begränsat flashminne kan det vara klokt att begränsa hur många dagars EPG-data som sparas lokalt. Mer data kräver mer minne och kan ibland göra att boxen svarar trögare. Rensa gammal EPG-cache med jämna mellanrum via pluginets inbyggda funktion – det är ett enkelt sätt att hålla boxen i trim.</p>
+<p>Håll ditt Enigma2-image uppdaterat. Uppdateringar till både EPG-Importer och CrossEPG kan lösa kompatibilitetsproblem med XMLTV-format som förändras över tid. Om enigma2 iptv epg plötsligt slutar fungera efter att det fungerat länge, kan en uppdatering av pluginet vara lösningen.</p>
+<p>Kontrollera också att din box visar rätt tid och tidszon. EPG-data använder tidsstämplar, och om boxens klocka är fel visas program på fel tidpunkter i tablån. Ställ in automatisk tidsynkronisering via NTP i boxens systeminställningar – det löser tidsrelaterade EPG-problem och är enkelt att aktivera på alla vanliga Enigma2-images.</p>
+
+<h2 id="bastaiptvhd-och-din-enigma2-box">BästaIPTVHD och din Enigma2-box</h2>
+<p>BästaIPTVHD är en nordisk IPTV-tjänst med svenska, norska, danska och finska kanaler i HD och 4K (för de kanaler som sänder i 4K). Tjänsten fungerar med alla enheter och appar som stödjer M3U och XMLTV, vilket inkluderar alla Enigma2-baserade mottagare oavsett märke och modell.</p>
+<p>Du väljer själv hur många enheter som ska kunna titta samtidigt – 1, 2 eller 3. Priset för ett 12-månaders abonnemang börjar på 769 kronor för en enhet (64 kr per månad). För 2 enheter kostar 12 månader 1 229 kronor och för 3 enheter 1 779 kronor. Du kan konfigurera enigma2 iptv epg på hur många boxar du vill, men du betalar för det antal skärmar som kan vara aktiva samtidigt. Det finns ingen bindningstid och inget automatiskt förnyas – du väljer period och enheter vid beställningen.</p>
+<p>Vill du testa kortare period finns det även alternativ på 1 månad (179 kr, 1 enhet), 3 månader (349 kr) och 6 månader (499 kr). Alla perioder och alla enhetsalternativ ger tillgång till samma kanaler och samma bildkvalitet – skillnaden är bara hur länge abonnemanget löper och hur många skärmar som kan titta aktivt samtidigt. Kanalutbudet inkluderar svenska, norska, danska och finska kanaler i HD och 4K.</p>
+<p>Beställning och installationshjälp sker via WhatsApp på svenska och engelska. Du får serveradress, användarnamn och lösenord via WhatsApp när betalningen är registrerad – exakt de uppgifter du behöver för att konfigurera enigma2 iptv epg enligt den här guiden. Vi tar emot Visa, Mastercard, Klarna, Apple Pay, Google Pay och PayPal.</p>
+<p>Vill du veta mer om hur EPG fungerar generellt med IPTV? Läs vår guide om <a href="/blogg/iptv-epg-tv-guide/">IPTV EPG och TV-guide</a> för en djupare genomgång. Du kan också jämföra inställningar med en annan populär EPG-lösning i guiden om <a href="/blogg/smart-iptv-epg/">Smart IPTV EPG</a>.</p>
+
+<div class="post-cta"><strong>Konfigurera IPTV på din Enigma2 idag</strong>Beställ ett abonnemang och få alla inloggningsuppgifter direkt via WhatsApp – klara att lägga in i din box. <a data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20har%20l%C3%A4st%20om%20enigma2%20iptv%20epg%20och%20vill%20best%C3%A4lla." rel="noopener" target="_blank">Beställ via WhatsApp</a></div>
+
+<h2 id="vanliga-fragor-om-enigma2-iptv-epg">Vanliga frågor om enigma2 iptv epg</h2>
+
+<h3>Fungerar detta med alla Enigma2-boxar?</h3>
+<p>Ja, alla Enigma2-baserade mottagare stöder XMLTV-baserad EPG via plugins som EPG-Importer eller CrossEPG. Det spelar ingen roll om det är en Dreambox, VU+, Gigablue, Octagon eller något annat märke – pluginen är tillgängliga för alla vanliga Enigma2-images. Kontrollera att ditt image är uppdaterat för bästa kompatibilitet med moderna XMLTV-format.</p>
+
+<h3>Varför är EPG-tablån tom på min box?</h3>
+<p>Det beror oftast på att kanal-ID:na i XMLTV-filen inte matchar de ID:n som används i kanalisten på boxen. Kontrollera att M3U-listan och XMLTV-URL:en är från samma IPTV-tjänst och att uppgifterna är korrekt inlagda i EPG-pluginet. En manuell Import now direkt efter att du sparat källan löser problemet i de flesta fall. Kontrollera även att boxens klocka är korrekt inställd – en felaktig tid kan göra att EPG visas för fel tidpunkter och ser ut att vara tom.</p>
+
+<h3>Hur ofta uppdateras EPG-data?</h3>
+<p>EPG-data uppdateras normalt en till två gånger per dygn om du har satt upp automatisk uppdatering i EPG-Importer eller CrossEPG. Manuell uppdatering sker när du klickar på Import now. EPG-datan täcker vanligtvis de kommande sju dagarna och inkluderar kanaltitel, starttid, sluttid och programbeskrivning för varje sändning.</p>
+
+<h3>Kan jag schemalägga inspelningar med EPG?</h3>
+<p>Många Enigma2-mottagare har inbyggd inspelningsfunktion. Om EPG-data är korrekt konfigurerad kan du schemalägga inspelningar direkt från programtablån, precis som med vanliga satellit-kanaler. Du behöver en extern hårddisk eller USB-enhet ansluten till boxen för lagring, och funktionen varierar något beroende på vilket Enigma2-image du kör.</p>
+
+<h3>Vilka betalningsmetoder tar ni emot?</h3>
+<p>BästaIPTVHD tar emot Visa, Mastercard, Maestro, Klarna, Apple Pay, Google Pay, PayPal, SEPA, Bancontact, iDEAL, giropay och Cartes Bancaires. Swish är tyvärr inte tillgängligt. Betalning och beställning sker via WhatsApp, och du väljer vid beställningen hur många samtida skärmar (1, 2 eller 3) och vilken period (1, 3, 6 eller 12 månader) du vill ha.</p>
+<aside class="sources" aria-label="Källor"><p class="sources-h">Källor och officiella hjälpsidor</p><ul><li><a href="https://www.bredbandskollen.se/" target="_blank" rel="noopener">Bredbandskollen (Internetstiftelsen)</a></li><li><a href="https://www.pts.se/" target="_blank" rel="noopener">PTS – Post- och telestyrelsen</a></li></ul></aside><aside class="author" aria-label="Om skribenten"><img class="author-pic" src="/assets/icons/mark.svg" width="56" height="56" alt=""><div><p><strong>Supporten på BästaIPTVHD</strong></p><p>Guiderna skrivs av supporten på BästaIPTVHD, samma personer som svarar på WhatsApp. Inställningar och appfunktioner kontrolleras mot tillverkarnas egna hjälpsidor, och vi rättar texten när något ändras. <a href="/om-oss/#sa-skriver-vi">Så skriver vi guiderna</a>.</p></div></aside><nav class="pn" aria-label="Fler guider"><a class="prev" href="https://bastaiptvhd.se/blogg/basta-iptv-leverantor-sverige/" rel="prev"><small>Föregående guide</small>Bästa IPTV leverantör Sverige 2026 – hitta rätt abonnemang</a></nav></article></div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand brand-foot" href="/" aria-label="BästaIPTVHD, startsida"><img class="mark" src="/assets/icons/mark.svg" width="36" height="36" alt=""><span class="wm"><b>Bästa</b><i>IPTV</i><sup>HD</sup></span></a>
+      <p class="foot-note">Abonnemang för svensk och nordisk tv i HD. Beställning och support via WhatsApp.</p>
+      <dl class="foot-contact">
+        <dt>WhatsApp</dt><dd><a data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20vill%20best%C3%A4lla%20B%C3%A4staIPTVHD." rel="noopener" target="_blank">+32 497 06 37 17</a></dd>
+      </dl>
+    </div>
+    <nav class="foot-nav" aria-label="Sidfot">
+      <a href="/iptv-abonnemang/">IPTV-abonnemang och priser</a>
+      <a href="/iptv-pa-smart-tv/">IPTV på Smart TV</a>
+      <a href="/iptv-box/">IPTV-box</a>
+      <a href="/iptv-for-sport/">Sport via IPTV</a>
+      <a href="/installera-iptv/">Installera IPTV</a>
+      <a href="/vanliga-fragor/">Vanliga frågor</a>
+      <a href="/blogg/">Guider</a>
+      <a href="/om-oss/">Om oss</a>
+      <a href="/kontakt/">Kontakt</a>
+      <a href="/villkor/">Villkor</a>
+      <a href="/integritetspolicy/">Integritetspolicy</a>
+      <a href="/cookies/">Cookies och statistik</a>
+    </nav>
+  </div>
+  <p class="wrap foot-legal">BästaIPTVHD är en oberoende tjänst och har inget samarbete med de tv-bolag, appar eller tillverkare som nämns på sidan. Kanalutbudet kan ändras över tid. © 2026 BästaIPTVHD</p>
+</footer>
+<a class="wa-float" data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20vill%20best%C3%A4lla%20B%C3%A4staIPTVHD." rel="noopener" target="_blank" aria-label="Beställ på WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>Beställ på WhatsApp</a>
+<a class="form-float" data-form-jump data-track="form_jump" href="/kontakt/" aria-label="Skriv till oss i kontaktformuläret"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><span>Skriv till oss</span></a>
+<aside aria-label="Beställ"><a class="sticky-cta" data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hej%21%20Jag%20vill%20best%C3%A4lla%20B%C3%A4staIPTVHD." rel="noopener" target="_blank">Beställ via WhatsApp <span>från 64 kr/mån</span></a></aside>
+<div class="consent" role="dialog" aria-live="polite" aria-label="Statistik" hidden data-consent>
+  <p>Vi vill räkna besök och klick för att förbättra sidan. Inga cookies, inga annonsspårare. <a href="/cookies/">Läs mer</a></p>
+  <div class="consent-btns">
+    <button class="btn btn-sm btn-line" type="button" data-consent-choice="no">Nej tack</button>
+    <button class="btn btn-sm" type="button" data-consent-choice="yes">Godkänn</button>
+  </div>
+</div>
+<script src="/assets/site.js?v=d983689b" defer></script>
+</body>
+</html>
