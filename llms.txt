@@ -137,5 +137,6 @@
 - [Iptv app philips – vilken passar din TV-modell?](https://bastaiptvhd.se/blogg/iptv-app-philips/): Rätt iptv app philips beror på om din TV kör Android TV, Google TV eller Saphi. På Android TV rekommenderas TiviMate eller IPTV Smarters Pro via Google Play. Har du Saphi är Smart IPTV det bästa valet och finns i Saphi App Gallery.
 - [Iptv app tv – hitta rätt app för din television](https://bastaiptvhd.se/blogg/iptv-app-tv/): En iptv app tv installerar du i din TV:s appbutik och loggar in med serveradressen, användarnamnet och lösenordet från din leverantör. BästaIPTVHD-abonnemang finns för 1–3 enheter, med priser från 179 kr per månad och kanaler från Sverige, Norge, Danmark och Finland. Du väljer abonnemangslängd fritt – det finns ingen bindningstid.
 - [IPTV app WebOS – hitta rätt app för din LG-tv](https://bastaiptvhd.se/blogg/iptv-app-webos/): En iptv app webos installeras via LG Content Store, till exempel Smart IPTV eller Flex IPTV. Du loggar in med server-adress, användarnamn och lösenord som du får från din leverantör. BästaIPTVHD erbjuder abonnemang utan bindningstid från 179 kr per månad för en enhet.
+- [IPTV Apple TV Sverige – komplett guide 2026](https://bastaiptvhd.se/blogg/iptv-apple-tv-sverige/): För att titta på iptv apple tv sverige laddar du ned IPTV Smarters Pro eller GSE Smart IPTV från App Store på din Apple TV. Ange server-URL, användarnamn och lösenord som du fått via WhatsApp efter betalning. Du behöver minst 10 Mbit/s per skärm för HD och 25 Mbit/s för 4K.
 
-Senast uppdaterad: 2026-12-13
+Senast uppdaterad: 2026-12-14
