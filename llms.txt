@@ -147,5 +147,6 @@
 - [Iptv direkt – kom igång med live-TV via internet](https://bastaiptvhd.se/blogg/iptv-direkt/): Iptv direkt betyder att du strömmar live-TV via bredband i stället för via antenn eller kabel. Du behöver en enhet med en IPTV-app och inloggningsuppgifter från BästaIPTVHD. Välj 1–3 samtidiga skärmar och en period på 1–12 månader utan bindningstid.
 - [IPTV Enigma2: så använder du det på din box](https://bastaiptvhd.se/blogg/iptv-enigma2/): IPTV Enigma2 betyder att din Enigma2-box spelar upp kanaler via internet med serveradress, användarnamn och lösenord som skickas på WhatsApp efter betalning. Du väljer 1, 2 eller 3 enheter samtidigt och 1, 3, 6 eller 12 månader, utan bindningstid. Priserna börjar på 179 kr för en månad med 1 enhet.
 - [IPTV EPG Sverige: så får du tv-guiden att stämma](https://bastaiptvhd.se/blogg/iptv-epg-sverige/): EPG är tv-guiden i IPTV-appen och laddas separat från kanalerna. Visar den fel tid beror det oftast på enhetens tidszon, och en tom guide behöver ofta bara några minuter eller en manuell uppdatering. Det finns ingen bindningstid, och du väljer 1, 2 eller 3 enheter.
+- [IPTV Fire: så tittar du på Fire TV Stick 2026](https://bastaiptvhd.se/blogg/iptv-fire/): iptv fire betyder att du tittar på IPTV via en Fire TV-enhet genom att installera en app och logga in med serveradress, användarnamn och lösenord. Du väljer 1, 2 eller 3 samtidiga enheter och en period på 1, 3, 6 eller 12 månader, utan bindningstid.
 
-Senast uppdaterad: 2026-12-18
+Senast uppdaterad: 2026-12-19
