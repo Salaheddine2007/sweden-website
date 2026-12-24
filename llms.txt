@@ -150,5 +150,6 @@
 - [IPTV Fire: så tittar du på Fire TV Stick 2026](https://bastaiptvhd.se/blogg/iptv-fire/): iptv fire betyder att du tittar på IPTV via en Fire TV-enhet genom att installera en app och logga in med serveradress, användarnamn och lösenord. Du väljer 1, 2 eller 3 samtidiga enheter och en period på 1, 3, 6 eller 12 månader, utan bindningstid.
 - [IPTV Firestick – så sätter du upp det 2026](https://bastaiptvhd.se/blogg/iptv-firestick/): IPTV på Firestick fungerar genom att du installerar en IPTV-app från Amazon Appstore och skriver in serveradress, användarnamn och lösenord från ditt abonnemang. Du väljer själv 1, 2 eller 3 samtidiga enheter, och priset börjar på 179 kr för en månad utan bindningstid.
 - [IPTV flera enheter: så många kan titta samtidigt](https://bastaiptvhd.se/blogg/iptv-flera-enheter/): Med IPTV flera enheter väljer du hur många skärmar som får spela samtidigt: 1, 2 eller 3. Appen kan installeras på fler apparater, det är bara antalet samtidiga uppspelningar som räknas. Priset börjar på 179 kr för en månad med en enhet och kanalerna är desamma i alla alternativ.
+- [IPTV i mobilen – så tittar du på live-TV i telefonen](https://bastaiptvhd.se/blogg/iptv-i-mobilen/): IPTV i mobilen fungerar på både iPhone och Android med en IPTV-spelare där du loggar in med serveradress, användarnamn och lösenord från oss. Du behöver minst 10 Mbit/s för HD och väljer själv om 1, 2 eller 3 enheter ska kunna titta samtidigt. Priset börjar på 179 kr för en månad och det finns ingen bindningstid.
 
-Senast uppdaterad: 2026-12-22
+Senast uppdaterad: 2026-12-24
